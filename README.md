@@ -4,6 +4,8 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🪙 Forging a Custom Lion Coin from Molten Steel](https://www.youtube.com/shorts/ZQebeBmLdcs) (2026-12-13)
+- [⚡ Watch Rust Vanish: Ultimate Metal Restoration](https://www.youtube.com/shorts/BkWx1df4y_Q) (2026-12-13)
 - [💻 Automate YouTube Sync With GitHub Actions](https://www.youtube.com/shorts/bsZxfyWm8yQ) (2026-12-12)
 - [phshto poetry beautiful day today man are very week the girls are going to the next mam](https://www.youtube.com/shorts/a5BGVeIgFHY) (2026-08-20)
 - [AI Car Restoration ASMR | Satisfying Rusty Car Restoration #Shorts](https://www.youtube.com/shorts/KHpimeL8ZH4) (2026-03-13)
@@ -17,6 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [Milo’s Life Changed in 10 Seconds! 💵🐾 #Shorts Poor Cat to Millionaire? Milo’s Crazy Story! 🐾 #Shorts](https://www.youtube.com/shorts/kmtJeyC6LMk) (2026-03-04)
 - [Al-generated video | Cat Train #cat #train#funny#cute #animal#youtubeshorts #shortvideo #shortsfeed](https://www.youtube.com/shorts/K1t6K-GZO2o) (2026-03-03)
 - [Ammi jalebi lai#Aivideo#babydance #treanding#foryou#viralvideoNORA ANIMATION](https://www.youtube.com/shorts/4vjEzXGo9Ds) (2026-03-02)
-- [AI Monkey / Viral AI Video Hashtags #monkeyai#viral#aivideos #ai#aivideo#aigenerated#monkeyai#aiart](https://www.youtube.com/shorts/5wC779pR-7I) (2026-03-01)
-- [| Make hot dog #aiart #miniature #miniatureworld#tinyworkers Tiny workers](https://www.youtube.com/shorts/IUC-d4i0_90) (2026-03-01)
 <!-- YT:END -->
