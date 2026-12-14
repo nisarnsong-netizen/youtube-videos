@@ -4,6 +4,8 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [💡 Best SEO Tips for AI Video Tool Creators 2026](https://www.youtube.com/shorts/eBsZSTdl2Sg) (2026-12-14)
+- [🏍️ Testing a Tiny Scale Model Motorcycle Engine](https://www.youtube.com/shorts/Lt3Xwh8rTPA) (2026-12-14)
 - [🔪 Satisfying ASMR: Slicing Fruit vs. Glass](https://www.youtube.com/shorts/f4OUQlQUFCU) (2026-12-13)
 - [🪙 Forging a Custom Lion Coin from Molten Steel](https://www.youtube.com/shorts/ZQebeBmLdcs) (2026-12-13)
 - [⚡ Watch Rust Vanish: Ultimate Metal Restoration](https://www.youtube.com/shorts/BkWx1df4y_Q) (2026-12-13)
@@ -17,6 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [He was just trying to make noodles  He Was Just Trying to Make Noodle Funny Cat Kitchen Chaos #short](https://www.youtube.com/shorts/WuTRdR2e1xs) (2026-03-05)
 - [Cute Fruit Baby ASMR 🍎 | So Relaxing & Satisfying!AI Fruit Baby ASMR 👶🍉 | Cutest Sounds Ever! 2026](https://www.youtube.com/shorts/6H8ebQ8iCYA) (2026-03-05)
 - [Fun Cartoon Adventure for Kids  Mini Cartoon Story for Kids 📖Kids Song & Cartoon Magic 🎵Super Shorts](https://www.youtube.com/shorts/path5zBgd3U) (2026-03-04)
-- [Milo’s Life Changed in 10 Seconds! 💵🐾 #Shorts Poor Cat to Millionaire? Milo’s Crazy Story! 🐾 #Shorts](https://www.youtube.com/shorts/kmtJeyC6LMk) (2026-03-04)
-- [Al-generated video | Cat Train #cat #train#funny#cute #animal#youtubeshorts #shortvideo #shortsfeed](https://www.youtube.com/shorts/K1t6K-GZO2o) (2026-03-03)
 <!-- YT:END -->
