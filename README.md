@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🤖 Top 3 AI Tools For Productivity 2026](https://www.youtube.com/shorts/7Jbg4BABcpI) (2026-12-15)
 - [Ginger Cat Fits Perfectly in a Cracked Bench 🐱](https://www.youtube.com/shorts/FkYWVYDVff4) (2026-12-14)
 - [💡 Best SEO Tips for AI Video Tool Creators 2026](https://www.youtube.com/shorts/eBsZSTdl2Sg) (2026-12-14)
 - [🏍️ Testing a Tiny Scale Model Motorcycle Engine](https://www.youtube.com/shorts/Lt3Xwh8rTPA) (2026-12-14)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [Allah Pak Sab Ko Sehat De ❤️ | Cute AI Baby Dua | #Shorts](https://www.youtube.com/shorts/LgLvFIoapbg) (2026-03-08)
 - [Dog Wants Food Fast But Cat Is Done With His Whining 😂🐶🐱 #shorts When Your Dog  😂🐶🐱 #shorts](https://www.youtube.com/shorts/SdhsnqQb9Gs) (2026-03-06)
 - [He was just trying to make noodles  He Was Just Trying to Make Noodle Funny Cat Kitchen Chaos #short](https://www.youtube.com/shorts/WuTRdR2e1xs) (2026-03-05)
-- [Cute Fruit Baby ASMR 🍎 | So Relaxing & Satisfying!AI Fruit Baby ASMR 👶🍉 | Cutest Sounds Ever! 2026](https://www.youtube.com/shorts/6H8ebQ8iCYA) (2026-03-05)
 <!-- YT:END -->
