@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🦁 Witness the Raw Power of a Male Lion’s Roar](https://www.youtube.com/shorts/pYZ9oEPDijk) (2026-12-16)
 - [🐱 Why Does Your Cat Slow Blink At You?](https://www.youtube.com/shorts/F0Zlrd59CEk) (2026-12-16)
 - [🐱 Cute Ginger Tabby Cat Pounces on Toy](https://www.youtube.com/shorts/l7RMGiFmLLA) (2026-12-15)
 - [🤖 Top 3 AI Tools For Productivity 2026](https://www.youtube.com/shorts/7Jbg4BABcpI) (2026-12-15)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [AI Car Restoration ASMR | Satisfying Rusty Car Restoration #Shorts](https://www.youtube.com/shorts/KHpimeL8ZH4) (2026-03-13)
 - [In Harmony With the Universe 🌌 | Epic AI Space Journey | Cinematic Galaxy Visuals #ai#aivideo#aiart](https://www.youtube.com/shorts/ERDkdbLoEoA) (2026-03-13)
 - [Bewafa Basanti 😂 | Funny AI Vegetable Story |Viral Shorts #viralvideo#trending#funnyvideos#aivideo](https://www.youtube.com/shorts/eQhR3SDpjM4) (2026-03-10)
-- [Allah Pak Sab Ko Sehat De ❤️ | Cute AI Baby Dua | #Shorts](https://www.youtube.com/shorts/LgLvFIoapbg) (2026-03-08)
 <!-- YT:END -->
