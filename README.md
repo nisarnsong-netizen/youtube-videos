@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🧹 Cleaning A Beautifully Detailed Miniature Bedroom](https://www.youtube.com/shorts/EdNrG_BtKuo) (2026-12-17)
 - [🦁 Witness the Raw Power of a Male Lion’s Roar](https://www.youtube.com/shorts/pYZ9oEPDijk) (2026-12-16)
 - [🐱 Why Does Your Cat Slow Blink At You?](https://www.youtube.com/shorts/F0Zlrd59CEk) (2026-12-16)
 - [🐱 Cute Ginger Tabby Cat Pounces on Toy](https://www.youtube.com/shorts/l7RMGiFmLLA) (2026-12-15)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [phshto poetry beautiful day today man are very week the girls are going to the next mam](https://www.youtube.com/shorts/a5BGVeIgFHY) (2026-08-20)
 - [AI Car Restoration ASMR | Satisfying Rusty Car Restoration #Shorts](https://www.youtube.com/shorts/KHpimeL8ZH4) (2026-03-13)
 - [In Harmony With the Universe 🌌 | Epic AI Space Journey | Cinematic Galaxy Visuals #ai#aivideo#aiart](https://www.youtube.com/shorts/ERDkdbLoEoA) (2026-03-13)
-- [Bewafa Basanti 😂 | Funny AI Vegetable Story |Viral Shorts #viralvideo#trending#funnyvideos#aivideo](https://www.youtube.com/shorts/eQhR3SDpjM4) (2026-03-10)
 <!-- YT:END -->
