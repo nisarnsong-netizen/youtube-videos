@@ -4,6 +4,8 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🦁 Lioness Drinking From A Forest Stream](https://www.youtube.com/shorts/KIs42pr5myU) (2026-12-17)
+- [🐈 Riding a Giant Cat Through a Neon City](https://www.youtube.com/shorts/TiETkb2x3as) (2026-12-17)
 - [🧹 Cleaning A Beautifully Detailed Miniature Bedroom](https://www.youtube.com/shorts/EdNrG_BtKuo) (2026-12-17)
 - [🦁 Witness the Raw Power of a Male Lion’s Roar](https://www.youtube.com/shorts/pYZ9oEPDijk) (2026-12-16)
 - [🐱 Why Does Your Cat Slow Blink At You?](https://www.youtube.com/shorts/F0Zlrd59CEk) (2026-12-16)
@@ -17,6 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [⚡ Watch Rust Vanish: Ultimate Metal Restoration](https://www.youtube.com/shorts/BkWx1df4y_Q) (2026-12-13)
 - [💻 Automate YouTube Sync With GitHub Actions](https://www.youtube.com/shorts/bsZxfyWm8yQ) (2026-12-12)
 - [phshto poetry beautiful day today man are very week the girls are going to the next mam](https://www.youtube.com/shorts/a5BGVeIgFHY) (2026-08-20)
-- [AI Car Restoration ASMR | Satisfying Rusty Car Restoration #Shorts](https://www.youtube.com/shorts/KHpimeL8ZH4) (2026-03-13)
-- [In Harmony With the Universe 🌌 | Epic AI Space Journey | Cinematic Galaxy Visuals #ai#aivideo#aiart](https://www.youtube.com/shorts/ERDkdbLoEoA) (2026-03-13)
 <!-- YT:END -->
