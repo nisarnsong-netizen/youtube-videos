@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🐕 Sharing A Special Treat With My Best Friend](https://www.youtube.com/shorts/f0LPz7oKsk8) (2026-12-18)
 - [🦁 Lioness Drinking From A Forest Stream](https://www.youtube.com/shorts/KIs42pr5myU) (2026-12-17)
 - [🐈 Riding a Giant Cat Through a Neon City](https://www.youtube.com/shorts/TiETkb2x3as) (2026-12-17)
 - [🧹 Cleaning A Beautifully Detailed Miniature Bedroom](https://www.youtube.com/shorts/EdNrG_BtKuo) (2026-12-17)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🪙 Forging a Custom Lion Coin from Molten Steel](https://www.youtube.com/shorts/ZQebeBmLdcs) (2026-12-13)
 - [⚡ Watch Rust Vanish: Ultimate Metal Restoration](https://www.youtube.com/shorts/BkWx1df4y_Q) (2026-12-13)
 - [💻 Automate YouTube Sync With GitHub Actions](https://www.youtube.com/shorts/bsZxfyWm8yQ) (2026-12-12)
-- [phshto poetry beautiful day today man are very week the girls are going to the next mam](https://www.youtube.com/shorts/a5BGVeIgFHY) (2026-08-20)
 <!-- YT:END -->
