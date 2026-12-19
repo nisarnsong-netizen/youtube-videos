@@ -4,6 +4,9 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🦁 The King of the Jungle Has a Sneezing Fit](https://www.youtube.com/shorts/oB5Ge35gruk) (2026-12-19)
+- [⚡ Anime Hero Unleashes Final Maximum Override](https://www.youtube.com/shorts/4VxmHiLLGw0) (2026-12-19)
+- [🐅 A Rare Morning Encounter With A Bengal Tiger](https://www.youtube.com/shorts/76RX2NqIcD0) (2026-12-19)
 - [🦁 Lion vs Tiger: Apex Predators Clash in the Rain](https://www.youtube.com/shorts/O1JA-h6VZ3Y) (2026-12-18)
 - [🦁 Rare Encounter: Tiger and Lion in the Wild](https://www.youtube.com/shorts/ecStOHR8MrU) (2026-12-18)
 - [🐕 Sharing A Special Treat With My Best Friend](https://www.youtube.com/shorts/f0LPz7oKsk8) (2026-12-18)
@@ -16,7 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🤖 Top 3 AI Tools For Productivity 2026](https://www.youtube.com/shorts/7Jbg4BABcpI) (2026-12-15)
 - [Ginger Cat Fits Perfectly in a Cracked Bench 🐱](https://www.youtube.com/shorts/FkYWVYDVff4) (2026-12-14)
 - [💡 Best SEO Tips for AI Video Tool Creators 2026](https://www.youtube.com/shorts/eBsZSTdl2Sg) (2026-12-14)
-- [🏍️ Testing a Tiny Scale Model Motorcycle Engine](https://www.youtube.com/shorts/Lt3Xwh8rTPA) (2026-12-14)
-- [🔪 Satisfying ASMR: Slicing Fruit vs. Glass](https://www.youtube.com/shorts/f4OUQlQUFCU) (2026-12-13)
-- [🪙 Forging a Custom Lion Coin from Molten Steel](https://www.youtube.com/shorts/ZQebeBmLdcs) (2026-12-13)
 <!-- YT:END -->
