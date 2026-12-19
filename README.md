@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🐕 Golden Retriever Chef Cooks Perfect Chicken](https://www.youtube.com/shorts/iHt5UZYnouE) (2026-12-19)
 - [🦁 The King of the Jungle Has a Sneezing Fit](https://www.youtube.com/shorts/oB5Ge35gruk) (2026-12-19)
 - [⚡ Anime Hero Unleashes Final Maximum Override](https://www.youtube.com/shorts/4VxmHiLLGw0) (2026-12-19)
 - [🐅 A Rare Morning Encounter With A Bengal Tiger](https://www.youtube.com/shorts/76RX2NqIcD0) (2026-12-19)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🐱 Cute Ginger Tabby Cat Pounces on Toy](https://www.youtube.com/shorts/l7RMGiFmLLA) (2026-12-15)
 - [🤖 Top 3 AI Tools For Productivity 2026](https://www.youtube.com/shorts/7Jbg4BABcpI) (2026-12-15)
 - [Ginger Cat Fits Perfectly in a Cracked Bench 🐱](https://www.youtube.com/shorts/FkYWVYDVff4) (2026-12-14)
-- [💡 Best SEO Tips for AI Video Tool Creators 2026](https://www.youtube.com/shorts/eBsZSTdl2Sg) (2026-12-14)
 <!-- YT:END -->
