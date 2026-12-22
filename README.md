@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🚚 A Friendly Lift Through The Rainy Night](https://www.youtube.com/shorts/0a9736VjtrU) (2026-12-22)
 - [🌃 Night Street Race: Supercar vs Tuner](https://www.youtube.com/shorts/v42ghuhnXaI) (2026-12-21)
 - [🦁 The Winged Lion's Morning Roar](https://www.youtube.com/shorts/Y5t6WN_d8_o) (2026-12-21)
 - [🌧️ Terrifying Intersection Collision Caught on Camera](https://www.youtube.com/shorts/X-WJMfR4k6o) (2026-12-20)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🐈 Riding a Giant Cat Through a Neon City](https://www.youtube.com/shorts/TiETkb2x3as) (2026-12-17)
 - [🧹 Cleaning A Beautifully Detailed Miniature Bedroom](https://www.youtube.com/shorts/EdNrG_BtKuo) (2026-12-17)
 - [🦁 Witness the Raw Power of a Male Lion’s Roar](https://www.youtube.com/shorts/pYZ9oEPDijk) (2026-12-16)
-- [🐱 Why Does Your Cat Slow Blink At You?](https://www.youtube.com/shorts/F0Zlrd59CEk) (2026-12-16)
 <!-- YT:END -->
