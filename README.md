@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🐱 Rain-Dancing Cat in Yellow Raincoat](https://www.youtube.com/shorts/0CBy9c9qbH8) (2026-12-22)
 - [🚚 A Friendly Lift Through The Rainy Night](https://www.youtube.com/shorts/0a9736VjtrU) (2026-12-22)
 - [🌃 Night Street Race: Supercar vs Tuner](https://www.youtube.com/shorts/v42ghuhnXaI) (2026-12-21)
 - [🦁 The Winged Lion's Morning Roar](https://www.youtube.com/shorts/Y5t6WN_d8_o) (2026-12-21)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🦁 Lioness Drinking From A Forest Stream](https://www.youtube.com/shorts/KIs42pr5myU) (2026-12-17)
 - [🐈 Riding a Giant Cat Through a Neon City](https://www.youtube.com/shorts/TiETkb2x3as) (2026-12-17)
 - [🧹 Cleaning A Beautifully Detailed Miniature Bedroom](https://www.youtube.com/shorts/EdNrG_BtKuo) (2026-12-17)
-- [🦁 Witness the Raw Power of a Male Lion’s Roar](https://www.youtube.com/shorts/pYZ9oEPDijk) (2026-12-16)
 <!-- YT:END -->
