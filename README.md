@@ -4,6 +4,9 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🎭 The Secret Mission Begins](https://www.youtube.com/shorts/3PL7-5I_FQk) (2026-12-23)
+- [🎅 Santa Claus Drifting a Supercar at Sunset](https://www.youtube.com/shorts/ZdsU3ETYBg8) (2026-12-23)
+- [🐅 Custom Tiger Sports Car Roars in the Rain](https://www.youtube.com/shorts/8Cpvf4ifSqU) (2026-12-23)
 - [🐱 Rain-Dancing Cat in Yellow Raincoat](https://www.youtube.com/shorts/0CBy9c9qbH8) (2026-12-22)
 - [🚚 A Friendly Lift Through The Rainy Night](https://www.youtube.com/shorts/0a9736VjtrU) (2026-12-22)
 - [🌃 Night Street Race: Supercar vs Tuner](https://www.youtube.com/shorts/v42ghuhnXaI) (2026-12-21)
@@ -16,7 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🦁 Lion vs Tiger: Apex Predators Clash in the Rain](https://www.youtube.com/shorts/O1JA-h6VZ3Y) (2026-12-18)
 - [🦁 Rare Encounter: Tiger and Lion in the Wild](https://www.youtube.com/shorts/ecStOHR8MrU) (2026-12-18)
 - [🐕 Sharing A Special Treat With My Best Friend](https://www.youtube.com/shorts/f0LPz7oKsk8) (2026-12-18)
-- [🦁 Lioness Drinking From A Forest Stream](https://www.youtube.com/shorts/KIs42pr5myU) (2026-12-17)
-- [🐈 Riding a Giant Cat Through a Neon City](https://www.youtube.com/shorts/TiETkb2x3as) (2026-12-17)
-- [🧹 Cleaning A Beautifully Detailed Miniature Bedroom](https://www.youtube.com/shorts/EdNrG_BtKuo) (2026-12-17)
 <!-- YT:END -->
