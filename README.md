@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🪷 The Incredible Journey From Lotus Seed To Bloom](https://www.youtube.com/shorts/DtykGBIPiEE) (2026-12-24)
 - [🎭 The Secret Mission Begins](https://www.youtube.com/shorts/3PL7-5I_FQk) (2026-12-23)
 - [🎅 Santa Claus Drifting a Supercar at Sunset](https://www.youtube.com/shorts/ZdsU3ETYBg8) (2026-12-23)
 - [🐅 Custom Tiger Sports Car Roars in the Rain](https://www.youtube.com/shorts/8Cpvf4ifSqU) (2026-12-23)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🐅 A Rare Morning Encounter With A Bengal Tiger](https://www.youtube.com/shorts/76RX2NqIcD0) (2026-12-19)
 - [🦁 Lion vs Tiger: Apex Predators Clash in the Rain](https://www.youtube.com/shorts/O1JA-h6VZ3Y) (2026-12-18)
 - [🦁 Rare Encounter: Tiger and Lion in the Wild](https://www.youtube.com/shorts/ecStOHR8MrU) (2026-12-18)
-- [🐕 Sharing A Special Treat With My Best Friend](https://www.youtube.com/shorts/f0LPz7oKsk8) (2026-12-18)
 <!-- YT:END -->
