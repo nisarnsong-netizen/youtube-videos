@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🐆 Serval Cat Confronts A Backyard Rooster](https://www.youtube.com/shorts/6NNraI1Zx_4) (2026-12-26)
 - [🐿️ Squirrel Steals My Pizza In The Park](https://www.youtube.com/shorts/P_p-xkzJJ9Q) (2026-12-26)
 - [🐉 A Cozy Moment Between A Dragon And A Tabby Cat](https://www.youtube.com/shorts/od_Y4nmiVUU) (2026-12-25)
 - [🦁 A Lion, A Cat, And A Chicken Cuddle Together](https://www.youtube.com/shorts/fRkPSDlhEjI) (2026-12-25)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🦁 The Winged Lion's Morning Roar](https://www.youtube.com/shorts/Y5t6WN_d8_o) (2026-12-21)
 - [🌧️ Terrifying Intersection Collision Caught on Camera](https://www.youtube.com/shorts/X-WJMfR4k6o) (2026-12-20)
 - [🐕 Golden Retriever Chef Cooks Perfect Chicken](https://www.youtube.com/shorts/iHt5UZYnouE) (2026-12-19)
-- [🦁 The King of the Jungle Has a Sneezing Fit](https://www.youtube.com/shorts/oB5Ge35gruk) (2026-12-19)
 <!-- YT:END -->
