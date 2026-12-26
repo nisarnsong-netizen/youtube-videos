@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🐿️ Squirrel Steals My Pizza In The Park](https://www.youtube.com/shorts/P_p-xkzJJ9Q) (2026-12-26)
 - [🐉 A Cozy Moment Between A Dragon And A Tabby Cat](https://www.youtube.com/shorts/od_Y4nmiVUU) (2026-12-25)
 - [🦁 A Lion, A Cat, And A Chicken Cuddle Together](https://www.youtube.com/shorts/fRkPSDlhEjI) (2026-12-25)
 - [🌌 Surviving The Black Hole Event Horizon](https://www.youtube.com/shorts/KotlaQmZotk) (2026-12-24)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🌧️ Terrifying Intersection Collision Caught on Camera](https://www.youtube.com/shorts/X-WJMfR4k6o) (2026-12-20)
 - [🐕 Golden Retriever Chef Cooks Perfect Chicken](https://www.youtube.com/shorts/iHt5UZYnouE) (2026-12-19)
 - [🦁 The King of the Jungle Has a Sneezing Fit](https://www.youtube.com/shorts/oB5Ge35gruk) (2026-12-19)
-- [⚡ Anime Hero Unleashes Final Maximum Override](https://www.youtube.com/shorts/4VxmHiLLGw0) (2026-12-19)
 <!-- YT:END -->
