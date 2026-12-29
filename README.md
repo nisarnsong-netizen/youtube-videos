@@ -4,6 +4,8 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🐈 A Rainy Day Cozy Moment With My Ginger Cat](https://www.youtube.com/shorts/IidtFP5ISqs) (2026-12-29)
+- [📚 Knowledge Is The Ultimate Quiet Power](https://www.youtube.com/shorts/GJrGhHkW3hQ) (2026-12-29)
 - [🎅 Santa Claus Takes The Stage For A Massive Drop](https://www.youtube.com/shorts/mohh4PGihJo) (2026-12-28)
 - [👁️ Awakening of the Ancient Dragon 🐉🐲](https://www.youtube.com/shorts/NdOoap0AA4U) (2026-12-27)
 - [🐆 Serval Cat Confronts A Backyard Rooster](https://www.youtube.com/shorts/6NNraI1Zx_4) (2026-12-26)
@@ -17,6 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🐅 Custom Tiger Sports Car Roars in the Rain](https://www.youtube.com/shorts/8Cpvf4ifSqU) (2026-12-23)
 - [🐱 Rain-Dancing Cat in Yellow Raincoat](https://www.youtube.com/shorts/0CBy9c9qbH8) (2026-12-22)
 - [🚚 A Friendly Lift Through The Rainy Night](https://www.youtube.com/shorts/0a9736VjtrU) (2026-12-22)
-- [🌃 Night Street Race: Supercar vs Tuner](https://www.youtube.com/shorts/v42ghuhnXaI) (2026-12-21)
-- [🦁 The Winged Lion's Morning Roar](https://www.youtube.com/shorts/Y5t6WN_d8_o) (2026-12-21)
 <!-- YT:END -->
