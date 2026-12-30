@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🏎️ The High-Stakes Pre-Race Hype](https://www.youtube.com/shorts/GwIZ4UwMZRQ) (2026-12-30)
 - [🚚 A Night Drive Down The Open Highway](https://www.youtube.com/shorts/A1hxgosad-U) (2026-12-30)
 - [🐈 A Rainy Day Cozy Moment With My Ginger Cat](https://www.youtube.com/shorts/IidtFP5ISqs) (2026-12-29)
 - [📚 Knowledge Is The Ultimate Quiet Power](https://www.youtube.com/shorts/GJrGhHkW3hQ) (2026-12-29)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🎭 The Secret Mission Begins](https://www.youtube.com/shorts/3PL7-5I_FQk) (2026-12-23)
 - [🎅 Santa Claus Drifting a Supercar at Sunset](https://www.youtube.com/shorts/ZdsU3ETYBg8) (2026-12-23)
 - [🐅 Custom Tiger Sports Car Roars in the Rain](https://www.youtube.com/shorts/8Cpvf4ifSqU) (2026-12-23)
-- [🐱 Rain-Dancing Cat in Yellow Raincoat](https://www.youtube.com/shorts/0CBy9c9qbH8) (2026-12-22)
 <!-- YT:END -->
