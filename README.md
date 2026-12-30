@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🚚 A Night Drive Down The Open Highway](https://www.youtube.com/shorts/A1hxgosad-U) (2026-12-30)
 - [🐈 A Rainy Day Cozy Moment With My Ginger Cat](https://www.youtube.com/shorts/IidtFP5ISqs) (2026-12-29)
 - [📚 Knowledge Is The Ultimate Quiet Power](https://www.youtube.com/shorts/GJrGhHkW3hQ) (2026-12-29)
 - [🎅 Santa Claus Takes The Stage For A Massive Drop](https://www.youtube.com/shorts/mohh4PGihJo) (2026-12-28)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🎅 Santa Claus Drifting a Supercar at Sunset](https://www.youtube.com/shorts/ZdsU3ETYBg8) (2026-12-23)
 - [🐅 Custom Tiger Sports Car Roars in the Rain](https://www.youtube.com/shorts/8Cpvf4ifSqU) (2026-12-23)
 - [🐱 Rain-Dancing Cat in Yellow Raincoat](https://www.youtube.com/shorts/0CBy9c9qbH8) (2026-12-22)
-- [🚚 A Friendly Lift Through The Rainy Night](https://www.youtube.com/shorts/0a9736VjtrU) (2026-12-22)
 <!-- YT:END -->
