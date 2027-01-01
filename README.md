@@ -4,6 +4,7 @@ Meri YouTube videos ki list (auto update)
 ## Latest videos
 
 <!-- YT:START -->
+- [🧶 How to Sew Custom Wool Booties for Your Dog](https://www.youtube.com/shorts/qi9Y6UCfr-o) (2027-01-01)
 - [❄️ Satisfying ASMR Crystal Ice Cake Slicing](https://www.youtube.com/shorts/8zf7bRkERQo) (2026-12-31)
 - [🏎️ The High-Stakes Pre-Race Hype](https://www.youtube.com/shorts/GwIZ4UwMZRQ) (2026-12-30)
 - [🚚 A Night Drive Down The Open Highway](https://www.youtube.com/shorts/A1hxgosad-U) (2026-12-30)
@@ -18,5 +19,4 @@ Meri YouTube videos ki list (auto update)
 - [🌌 Surviving The Black Hole Event Horizon](https://www.youtube.com/shorts/KotlaQmZotk) (2026-12-24)
 - [🪷 The Incredible Journey From Lotus Seed To Bloom](https://www.youtube.com/shorts/DtykGBIPiEE) (2026-12-24)
 - [🎭 The Secret Mission Begins](https://www.youtube.com/shorts/3PL7-5I_FQk) (2026-12-23)
-- [🎅 Santa Claus Drifting a Supercar at Sunset](https://www.youtube.com/shorts/ZdsU3ETYBg8) (2026-12-23)
 <!-- YT:END -->
